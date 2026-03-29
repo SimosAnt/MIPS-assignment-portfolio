@@ -1,0 +1,58 @@
+**** module/scope: ForwardUnit
+     Flip-Flops   : 0
+     Logic Gates  : 320
+     EQUALITY[5]: 4 units
+     EQUALITY[32]: 4 units
+     MUX[2]: 8 slices
+     LOG[13]: 1 unaccounted
+     LOG[14]: 1 unaccounted
+**** TOTALS
+     Flip-Flops   : 0
+     Logic Gates  : 320
+     EQUALITY[5]: 4 units
+     EQUALITY[32]: 4 units
+     MUX[2]: 8 slices
+     LOG[13]: 1 unaccounted
+     LOG[14]: 1 unaccounted
+**** module/scope: HazardUnit
+     Flip-Flops   : 0
+     Logic Gates  : 24
+     EQUALITY[5]: 2 units
+     MUX[2]: 1 slices
+     LOG[13]: 1 unaccounted
+     LOG[14]: 1 unaccounted
+**** TOTALS
+     Flip-Flops   : 0
+     Logic Gates  : 24
+     EQUALITY[5]: 2 units
+     MUX[2]: 1 slices
+     LOG[13]: 1 unaccounted
+     LOG[14]: 1 unaccounted
+**** module/scope: control_alu
+     Flip-Flops   : 0
+     Logic Gates  : 0
+     LPM[5]: 2 unaccounted
+     LOG[13]: 1 unaccounted
+     LOG[14]: 1 unaccounted
+**** TOTALS
+     Flip-Flops   : 0
+     Logic Gates  : 0
+     LPM[5]: 2 unaccounted
+     LOG[13]: 1 unaccounted
+     LOG[14]: 1 unaccounted
+**** module/scope: control_main
+     Flip-Flops   : 0
+     Logic Gates  : 14
+     EQUALITY[6]: 1 units
+     MUX[2]: 1 slices
+     LPM[5]: 11 unaccounted
+     LOG[13]: 1 unaccounted
+     LOG[14]: 1 unaccounted
+**** TOTALS
+     Flip-Flops   : 0
+     Logic Gates  : 14
+     EQUALITY[6]: 1 units
+     MUX[2]: 1 slices
+     LPM[5]: 11 unaccounted
+     LOG[13]: 1 unaccounted
+     LOG[14]: 1 unaccounted
